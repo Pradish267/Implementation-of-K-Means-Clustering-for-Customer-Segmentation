@@ -24,8 +24,8 @@ To write a program to implement the K Means Clustering for Customer Segmentation
 ```
 /*
 Program to implement the K Means Clustering for Customer Segmentation.
-Developed by: HARISH M
-RegisterNumber: 212224110021
+Developed by: Pradish Priyan S P
+RegisterNumber: 212225230210
 */
 import pandas as pd
 import matplotlib.pyplot as plt
